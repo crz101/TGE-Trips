@@ -2886,9 +2886,9 @@ window.TGE_MOMENTS = [
   <div class="tge-pop-card">
     <button type="button" class="tge-pop-close" id="tgePopClose" aria-label="Close">×</button>
     <div class="tge-pop-top">
-      <div class="bf-eyebrow" id="tgePopEyebrow">✦ Maldives VIP BLACK FRIDAY ✦</div>
-      <h2 class="tge-pop-title" id="tgePopTitle">EXTRA <em>$200 OFF</em> 🐋</h2>
-      <p class="tge-pop-lead">EXTRA $200 OFF discount on top of the Black Friday Sale + special discount codes, new dates & deal drops, sent to you before anyone else.</p>
+      <div class="bf-eyebrow" id="tgePopEyebrow">✦ Maldives VIP Exclusive ✦</div>
+      <h2 class="tge-pop-title" id="tgePopTitle">GET <em>$200 OFF</em> 🐋</h2>
+      <p class="tge-pop-lead">GET $200 OFF discount on top of the current sale + special discount codes, new dates & deal drops, sent to you before anyone else.</p>
     </div>
     <div class="tge-pop-body">
       <form id="tgePopForm" novalidate>
@@ -2909,7 +2909,7 @@ window.TGE_MOMENTS = [
         <p class="tge-pop-fine">Women only · No commitment</p>
       </form>
       <div class="tge-pop-done" id="tgePopDone" hidden>
-        <h3>Use code: BLACKFRIDAYVIP</h3>
+        <h3>Use code: MALDIVESVIP200</h3>
         <p>Last step: join the Maldives VIP group chat, where photo sneakpeeks, discount codes & the latest trip updates land first.</p>
         <a class="vip-wa-btn" data-vip-wa href="#" target="_blank" rel="noopener">💬 Join the VIP Group Chat</a>
       </div>
@@ -2996,7 +2996,7 @@ window.TGE_MOMENTS = [
   var lastFocus = null, autoShown = false;
   var joined = function () { return store.get('tgeMaldivesVipJoined') === '1'; };
   var snoozed = function () { var t = parseInt(store.get('tgeMaldivesPopSnooze') || '0', 10); return Date.now() < t; };
-  if (end > Date.now()) { document.getElementById('tgePopEyebrow').textContent = '✦ Black Friday · VIP list ✦'; }
+  if (end > Date.now()) { document.getElementById('tgePopEyebrow').textContent = '✦ Maldives VIP Exclusive ✦'; }
 
   function openPop(source) {
     if (!pop || pop.classList.contains('open')) return;
