@@ -3004,15 +3004,15 @@ window.TGE_MOMENTS = [
   <div class="tge-pop-card">
     <button type="button" class="tge-pop-close" id="tgePopClose" aria-label="Close">×</button>
     <div class="tge-pop-top">
-      <div class="bf-eyebrow" id="tgePopEyebrow">✦ Island Life VIP list ✦</div>
-      <h2 class="tge-pop-title" id="tgePopTitle">Get <em>first dibs</em> 🌴</h2>
-      <p class="tge-pop-lead">Special discounts, new dates & deal drops, sent to you before anyone else.</p>
+      <div class="bf-eyebrow" id="tgePopEyebrow">✦ Island Life VIP Exclusive ✦</div>
+      <h2 class="tge-pop-title" id="tgePopTitle">GET <em>$100 OFF</em> 🌴</h2>
+      <p class="tge-pop-lead">GET $100 OFF discount on top of the current sale + special discount codes, new dates & deal drops, sent to you before anyone else.</p>
     </div>
     <div class="tge-pop-body">
       <form id="tgePopForm" novalidate>
         <ul>
-          <li>VIP-only discounts & sale early access</li>
-          <li>New trip dates & spots opening up</li>
+          <li>VIP-only Discounts Codes & Sale Early-Access</li>
+          <li>Trip Updates, New Dates & Spots opening up</li>
           <li>No spam, ever. Unsubscribe anytime</li>
         </ul>
         <label class="tge-pop-field"><span>First name</span><input name="name" type="text" autocomplete="given-name" required></label>
@@ -3022,14 +3022,14 @@ window.TGE_MOMENTS = [
         <input type="hidden" name="trip" value="Island Life — Bali, Nusa Lembongan &amp; Nusa Penida">
         <input type="hidden" name="list" value="Bali VIP + mailing list (special discounts, new dates, deal drops)">
         <input type="hidden" name="source" value="">
-        <button class="tge-pop-submit" type="submit">✦ Count me in ✦</button>
+        <button class="tge-pop-submit" type="submit">✦ Join VIP ✦</button>
         <p class="tge-pop-err" id="tgePopErr" hidden>Something went wrong, please try again or message us on WhatsApp.</p>
         <p class="tge-pop-fine">Women only · No commitment</p>
       </form>
       <div class="tge-pop-done" id="tgePopDone" hidden>
-        <h3>You're on the list 🤍</h3>
-        <p>Last step: join the TGE VIP group chat, where early access & deal drops land first.</p>
-        <a class="vip-wa-btn" data-vip-wa href="#" target="_blank" rel="noopener">💬 Join the VIP group chat</a>
+        <h3>Use code: BALIVIP100</h3>
+        <p>Last step: join the Island Life VIP group chat, where photo sneakpeeks, discount codes & the latest trip updates land first.</p>
+        <a class="vip-wa-btn" data-vip-wa href="#" target="_blank" rel="noopener">💬 Join the VIP Group Chat</a>
       </div>
     </div>
   </div>
@@ -3113,7 +3113,7 @@ window.TGE_MOMENTS = [
   var lastFocus = null, autoShown = false;
   var joined = function () { return store.get('tgeBaliVipJoined') === '1'; };
   var snoozed = function () { var t = parseInt(store.get('tgeBaliPopSnooze') || '0', 10); return Date.now() < t; };
-  if (end > Date.now()) { document.getElementById('tgePopEyebrow').textContent = '✦ Black Friday · VIP list ✦'; }
+  if (end > Date.now()) { document.getElementById('tgePopEyebrow').textContent = '✦ Island Life VIP Exclusive ✦'; }
 
   function openPop(source) {
     if (!pop || pop.classList.contains('open')) return;
