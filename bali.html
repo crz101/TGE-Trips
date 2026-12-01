@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- PERFORMANCE: first hero photo starts downloading straight away (faster first view from ads) -->
 <link rel="preload" as="image" href="lembongan.jpg" fetchpriority="high">
 <!-- Google tag (gtag.js) - Google Ads AW-18590926472. Conversions (Purchase / Begin Checkout / Lead) fire from /tge-tracking.js -->
@@ -696,7 +696,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 .moments-lb { position: fixed; inset: 0; z-index: 10000; background: rgba(15,25,26,0.94); display: none; align-items: center; justify-content: center; padding: 1.5rem; }
 .moments-lb.open { display: flex; }
 .moments-lb-stage img, .moments-lb-stage video { max-width: min(92vw, 1100px); max-height: 84vh; border-radius: 12px; object-fit: contain; }
-.moments-lb-btn { position: absolute; width: 48px; height: 48px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.15); color: #fff; font-size: 1.2rem; cursor: button; }
+.moments-lb-btn { position: absolute; width: 48px; height: 48px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.15); color: #fff; font-size: 1.2rem; cursor: pointer; }
 .moments-lb-btn:hover { background: rgba(255,255,255,0.28); }
 .moments-lb-close { top: 18px; right: 18px; }
 .moments-lb-prev { left: 18px; top: 50%; transform: translateY(-50%); }
@@ -781,7 +781,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 .founder-ig { align-self: flex-start; font-size: 0.85rem; font-weight: 500; }
 .founder-sign { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.45rem; color: var(--ocean-deep); }
 .swipe-dots { display: none; justify-content: center; gap: 6px; margin-top: 0.75rem; }
-.swipe-dots button { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 7px; background: rgba(201,169,110,0.35); cursor: button; transition: width .25s ease, background .25s ease; }
+.swipe-dots button { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 7px; background: rgba(201,169,110,0.35); cursor: pointer; transition: width .25s ease, background .25s ease; }
 .swipe-dots button.on { width: 20px; background: var(--gold); }
 @media (max-width: 860px) {
   .founder-wrap { grid-template-columns: 1fr; gap: 1.5rem; }
@@ -827,7 +827,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 /* How booking works stepper */
 .bookflow-section .section-title { margin-bottom: 2rem; }
 .tge-steps { max-width: 820px; margin: 0 auto 1rem; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.6rem; }
-.tge-step-btn { min-height: 92px; padding: 1rem; border-radius: 18px; border: 1px solid var(--hair-2); background: #fff; color: var(--text-dark); text-align: left; cursor: button; display: flex; flex-direction: column; gap: 0.3rem; transition: all .25s ease; }
+.tge-step-btn { min-height: 92px; padding: 1rem; border-radius: 18px; border: 1px solid var(--hair-2); background: #fff; color: var(--text-dark); text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 0.3rem; transition: all .25s ease; }
 .tge-step-btn .n { font-family: 'Cormorant Garamond', serif; font-size: 1.7rem; font-weight: 600; line-height: 1; }
 .tge-step-btn .t { font-size: 0.86rem; font-weight: 500; line-height: 1.3; }
 .tge-step-btn.active { background: linear-gradient(135deg, var(--ocean-deep), var(--ocean)); border-color: transparent; color: #fff; box-shadow: 0 10px 28px rgba(74,155,173,0.25); }
@@ -868,7 +868,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 .interest-field { flex: 1 1 200px; display: flex; flex-direction: column; gap: 0.35rem; }
 .interest-label { font-size: 0.68rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 500; }
 .interest-input { min-height: 48px; padding: 0 1rem; border: 1px solid rgba(201,169,110,0.3); border-radius: 12px; font-family: inherit; font-size: 0.95rem; background: #fff; color: var(--text-dark); }
-.interest-btn { min-height: 48px; padding: 0 1.75rem; border: 0; border-radius: 50px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #fff; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; cursor: button; box-shadow: var(--shadow-cta); }
+.interest-btn { min-height: 48px; padding: 0 1.75rem; border: 0; border-radius: 50px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #fff; font-size: 0.78rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; cursor: pointer; box-shadow: var(--shadow-cta); }
 @media (max-width: 640px) { .interest-inner { padding: 1.75rem 1.15rem; } .interest-btn { width: 100%; } }
 
 /* Social */
@@ -919,13 +919,13 @@ section { padding: 4.5rem 2rem; position: relative; }
    ===================================================================== */
 .trip-mosaic-wrap { padding: 1.5rem 2rem 0; }
 .trip-mosaic { position: relative; max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 250px 250px; gap: 10px; border-radius: var(--r-big); overflow: hidden; }
-.mosaic-tile { position: relative; padding: 0; border: 0; cursor: button; overflow: hidden; background: linear-gradient(160deg, var(--teal-soft), var(--ocean-light)); }
+.mosaic-tile { position: relative; padding: 0; border: 0; cursor: pointer; overflow: hidden; background: linear-gradient(160deg, var(--teal-soft), var(--ocean-light)); }
 .mosaic-tile:first-child { grid-row: span 2; }
 .mosaic-tile img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s ease; }
 .mosaic-tile:hover img { transform: scale(1.05); }
 .mosaic-cap { position: absolute; left: 0; right: 0; bottom: 0; padding: 3rem 1rem 0.85rem; text-align: left; color: #fff; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.1rem; line-height: 1.25; background: linear-gradient(to top, rgba(44,62,64,0.78), rgba(44,62,64,0)); }
 .mosaic-tile:first-child .mosaic-cap { font-size: 1.45rem; padding: 4rem 1.4rem 1.2rem; }
-.mosaic-all { position: absolute; right: 16px; top: 16px; z-index: 2; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 1.1rem; border-radius: 50px; border: 0; background: #fff; color: var(--text-dark); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; cursor: button; box-shadow: 0 8px 30px rgba(0,0,0,0.15); }
+.mosaic-all { position: absolute; right: 16px; top: 16px; z-index: 2; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 1.1rem; border-radius: 50px; border: 0; background: #fff; color: var(--text-dark); font-size: 0.72rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; cursor: pointer; box-shadow: 0 8px 30px rgba(0,0,0,0.15); }
 .mosaic-count { display: none; }
 @media (max-width: 760px) {
   .trip-mosaic-wrap { padding: 0; }
@@ -990,13 +990,13 @@ section { padding: 4.5rem 2rem; position: relative; }
 .tgx-dep:last-child { border-bottom: 0; }
 .tgx-dep.active { background: #fff; box-shadow: inset 3px 0 0 var(--ocean-deep); }
 .tgx-dep.is-out { opacity: 0.65; }
-.tgx-dep-date { background: none; border: 0; padding: 0; min-height: 44px; text-align: left; cursor: button; color: inherit; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 600; line-height: 1.2; }
+.tgx-dep-date { background: none; border: 0; padding: 0; min-height: 44px; text-align: left; cursor: pointer; color: inherit; font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 600; line-height: 1.2; }
 .tgx-dep-date:hover { color: var(--ocean-deep); }
 .tgx-dep-len { font-size: 0.86rem; color: var(--text-light); }
 .tgx-dep-status { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ocean-deep); }
 .tgx-dep-status.hot { color: var(--rose-text); }
 .tgx-dep-status.out { color: var(--text-light); font-weight: 500; text-decoration: line-through; }
-.tgx-dep-cta { min-height: 44px; padding: 0 1.3rem; border-radius: 50px; border: 0; cursor: button; white-space: nowrap; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #fff; background: linear-gradient(135deg, var(--gold), var(--gold-light)); box-shadow: 0 6px 20px rgba(201,169,110,0.3); }
+.tgx-dep-cta { min-height: 44px; padding: 0 1.3rem; border-radius: 50px; border: 0; cursor: pointer; white-space: nowrap; font-size: 0.72rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #fff; background: linear-gradient(135deg, var(--gold), var(--gold-light)); box-shadow: 0 6px 20px rgba(201,169,110,0.3); }
 .tgx-dep-cta.alt { background: transparent; color: var(--text-dark); border: 1px solid rgba(201,169,110,0.5); box-shadow: none; }
 @media (max-width: 640px) {
   .tgx-dep { grid-template-columns: 1fr auto; gap: 0.15rem 0.75rem; padding: 0.85rem 1rem; }
@@ -1014,10 +1014,10 @@ section { padding: 4.5rem 2rem; position: relative; }
 .slide-caption { position: absolute; left: 0; right: 0; bottom: 0; padding: 4rem 1.5rem 1.25rem; color: #fff; background: linear-gradient(to top, rgba(44,62,64,0.75), rgba(44,62,64,0)); }
 .slide-caption-title { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.4rem; line-height: 1.25; }
 .slide-caption-title:empty, .slide-caption-sub:empty { display: none; }
-.slide-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 46px; height: 46px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.9); color: var(--text-dark); font-size: 1.05rem; cursor: button; z-index: 2; }
+.slide-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 46px; height: 46px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.9); color: var(--text-dark); font-size: 1.05rem; cursor: pointer; z-index: 2; }
 .slide-prev { left: 14px; } .slide-next { right: 14px; }
 .slide-dots { display: flex; justify-content: center; flex-wrap: wrap; gap: 6px; margin-top: 0.9rem; }
-.slide-dots button { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 7px; background: rgba(201,169,110,0.35); cursor: button; }
+.slide-dots button { width: 7px; height: 7px; padding: 0; border: 0; border-radius: 7px; background: rgba(201,169,110,0.35); cursor: pointer; }
 .slide-dots button.on { width: 20px; background: var(--gold); }
 .slideshow-after { display: flex; justify-content: flex-start; margin-top: 1.25rem; }
 @media (max-width: 640px) { .slide { aspect-ratio: 4 / 5; } .slide-btn { width: 40px; height: 40px; } .slideshow-wrapper { margin: 0 -1.15rem; border-radius: 0; } }
@@ -1033,7 +1033,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 
 /* Where you'll stay */
 .dep-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.25rem; }
-.dep-tab { min-height: 56px; padding: 0.45rem 1rem; border-radius: 16px; border: 1px solid var(--hair-2); background: transparent; cursor: button; text-align: left; color: var(--text-dark); display: flex; flex-direction: column; justify-content: center; transition: all .2s ease; }
+.dep-tab { min-height: 56px; padding: 0.45rem 1rem; border-radius: 16px; border: 1px solid var(--hair-2); background: transparent; cursor: pointer; text-align: left; color: var(--text-dark); display: flex; flex-direction: column; justify-content: center; transition: all .2s ease; }
 .dep-tab:hover { border-color: var(--gold); }
 .dep-tab.active { background: #fff; border: 1.5px solid var(--ocean-deep); box-shadow: 0 8px 24px rgba(74,155,173,0.15); }
 .dep-tab-date { font-weight: 600; font-size: 0.88rem; }
@@ -1049,12 +1049,12 @@ section { padding: 4.5rem 2rem; position: relative; }
 .stay-photo { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: linear-gradient(160deg, var(--teal-soft), var(--lagoon)); }
 .stay-slides { display: flex; height: 100%; transition: transform .5s ease; }
 .stay-slides img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; }
-.stay-slider-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.9); cursor: button; font-size: 1.05rem; color: var(--text-dark); z-index: 2; opacity: 0; transition: opacity .25s ease; }
+.stay-slider-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(255,255,255,0.9); cursor: pointer; font-size: 1.05rem; color: var(--text-dark); z-index: 2; opacity: 0; transition: opacity .25s ease; }
 .stay-card:hover .stay-slider-btn, .stay-slider-btn:focus-visible { opacity: 1; }
 .stay-slider-prev { left: 8px; } .stay-slider-next { right: 8px; }
 .stay-slider[data-single] .stay-slider-btn, .stay-slider[data-single] .stay-slider-dots { display: none; }
 .stay-slider-dots { position: absolute; bottom: 8px; left: 0; right: 0; display: flex; justify-content: center; gap: 5px; z-index: 2; }
-.stay-slider-dot { width: 6px; height: 6px; padding: 0; border: 0; border-radius: 6px; background: rgba(255,255,255,0.6); cursor: button; }
+.stay-slider-dot { width: 6px; height: 6px; padding: 0; border: 0; border-radius: 6px; background: rgba(255,255,255,0.6); cursor: pointer; }
 .stay-slider-dot.active { width: 16px; background: #fff; }
 .stay-body { padding: 1.1rem 1.15rem 1.25rem; display: flex; flex-direction: column; gap: 0.4rem; }
 .stay-island { font-size: 0.64rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-text); }
@@ -1079,7 +1079,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 /* Itinerary viewer */
 .itin { display: grid; grid-template-columns: 240px 1fr; border-radius: var(--r-card); overflow: hidden; border: 1px solid var(--hair); background: #fff; }
 .itin-rail { background: linear-gradient(180deg, var(--cream-warm), var(--teal-soft)); padding: 0.85rem; display: flex; flex-direction: column; gap: 4px; }
-.itin-rail button { min-height: 48px; padding: 0.55rem 0.85rem; border: 0; border-radius: 14px; background: transparent; text-align: left; cursor: button; color: var(--text-dark); }
+.itin-rail button { min-height: 48px; padding: 0.55rem 0.85rem; border: 0; border-radius: 14px; background: transparent; text-align: left; cursor: pointer; color: var(--text-dark); }
 .itin-rail button small { display: block; font-size: 0.6rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-light); }
 .itin-rail button span { display: block; font-family: 'Cormorant Garamond', serif; font-size: 0.98rem; font-weight: 600; line-height: 1.25; }
 .itin-rail button.on { background: linear-gradient(135deg, var(--gold), var(--ocean)); color: #fff; }
@@ -1091,7 +1091,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 .itin-count { font-size: 0.7rem; letter-spacing: 0.22em; color: var(--gold-light); }
 .itin-title { margin: 0.15rem 0 0; font-family: 'Cormorant Garamond', serif; font-size: 1.75rem; font-weight: 600; line-height: 1.15; }
 .itin-arrows { display: flex; gap: 0.5rem; flex: none; }
-.itin-arrows button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.6); background: rgba(255,255,255,0.15); color: #fff; font-size: 1rem; cursor: button; }
+.itin-arrows button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.6); background: rgba(255,255,255,0.15); color: #fff; font-size: 1rem; cursor: pointer; }
 .itin-arrows button:hover { background: rgba(255,255,255,0.3); }
 .itin-body { padding: 1.4rem 1.75rem 1.6rem; animation: fadeUp .35s ease; }
 .itin-body .highlight-item { display: flex; gap: 0.6rem; padding: 0.55rem 0; border-bottom: 1px solid rgba(201,169,110,0.12); font-size: 0.95rem; line-height: 1.6; }
@@ -1099,7 +1099,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 .itin-body .highlight-icon { flex: none; }
 .itin-body .day-tag, .itinerary-timeline { display: none; }
 .itin-route { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.9rem; }
-.itin-route button { min-height: 40px; padding: 0 1rem; border-radius: 50px; border: 1px solid var(--hair-2); background: #fff; color: var(--text-dark); font-size: 0.78rem; font-weight: 500; cursor: button; }
+.itin-route button { min-height: 40px; padding: 0 1rem; border-radius: 50px; border: 1px solid var(--hair-2); background: #fff; color: var(--text-dark); font-size: 0.78rem; font-weight: 500; cursor: pointer; }
 .itin-route button.on { background: var(--ocean-deep); border-color: var(--ocean-deep); color: #fff; }
 .itin-route .arrow { align-self: center; color: var(--gold); font-size: 0.8rem; }
 .itin-mnav { display: none; }
@@ -1113,7 +1113,7 @@ section { padding: 4.5rem 2rem; position: relative; }
   .itin-title { font-size: 1.4rem; }
   .itin-body { padding: 1.1rem 1.15rem 0.5rem; }
   .itin-mnav { display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 1rem 1rem; }
-  .itin-mnav button { width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(201,169,110,0.5); background: #fff; font-size: 1rem; cursor: button; }
+  .itin-mnav button { width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(201,169,110,0.5); background: #fff; font-size: 1rem; cursor: pointer; }
   .itin-mnav button.next { border: 0; background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #fff; }
   .itin-mnav span { font-size: 0.72rem; letter-spacing: 0.2em; color: var(--text-light); }
   .itin-route .arrow { display: none; }
@@ -1168,7 +1168,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 @media (max-width: 640px) {
   .why-grid { grid-template-columns: 1fr; gap: 0.5rem; }
   .why-card { padding: 0.25rem 1.1rem; }
-  .why-card-head { min-height: 56px; cursor: button; }
+  .why-card-head { min-height: 56px; cursor: pointer; }
   .why-caret { display: inline-block; }
   .why-card .why-card-text { display: none; padding-bottom: 1rem; margin-top: 0; }
   .why-card.open .why-card-text { display: block; }
@@ -1179,7 +1179,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 .faq-wrapper { background: var(--glass); border: 1px solid var(--hair); border-radius: var(--r-card); padding: 0.4rem 1.6rem; }
 .faq-item { border-bottom: 1px solid var(--hair); }
 .faq-item:last-child { border-bottom: 0; }
-.faq-question { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 60px; padding: 0.9rem 0; cursor: button; font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; line-height: 1.3; }
+.faq-question { display: flex; justify-content: space-between; align-items: center; gap: 1rem; min-height: 60px; padding: 0.9rem 0; cursor: pointer; font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; font-weight: 600; line-height: 1.3; }
 .faq-arrow { flex: none; color: var(--gold); transition: transform .3s ease; }
 .faq-item.open .faq-arrow { transform: rotate(180deg); }
 .faq-answer { display: none; padding: 0 0 1.2rem; }
@@ -1200,7 +1200,7 @@ section { padding: 4.5rem 2rem; position: relative; }
 .book-note { margin-top: -0.35rem; font-size: 0.8rem; color: var(--text-light); }
 .book-label { font-size: 0.64rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-light); margin-top: 0.2rem; }
 .book-deps { display: flex; flex-direction: column; gap: 0.4rem; }
-.book-dep { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; min-height: 46px; padding: 0.4rem 0.9rem; border-radius: 14px; border: 1px solid rgba(201,169,110,0.25); background: #fff; cursor: button; text-align: left; font-size: 0.86rem; font-weight: 500; color: var(--text-dark); }
+.book-dep { display: flex; justify-content: space-between; align-items: center; gap: 0.6rem; min-height: 46px; padding: 0.4rem 0.9rem; border-radius: 14px; border: 1px solid rgba(201,169,110,0.25); background: #fff; cursor: pointer; text-align: left; font-size: 0.86rem; font-weight: 500; color: var(--text-dark); }
 .book-dep:hover { border-color: var(--gold); }
 .book-dep.active { background: var(--teal-soft); border: 1.5px solid var(--ocean-deep); }
 .book-dep small { font-size: 0.58rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--rose-text); white-space: nowrap; }
@@ -1314,7 +1314,7 @@ html, body { overflow-x: hidden; }
 .bf-chip { margin: 0.35rem 0 0.2rem; padding: 0.55rem 0.8rem; border-radius: 14px; background: linear-gradient(135deg, var(--cream-warm), var(--teal-soft)); border: 1px solid var(--hair-2); font-size: 0.74rem; line-height: 1.45; color: var(--text-dark); }
 .bf-chip strong { color: var(--ocean-deep); }
 .bf-chip .bf-mini { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--rose-text); }
-.vip-link-sm { display: block; margin-top: 0.15rem; text-align: center; font-size: 0.76rem; color: var(--ocean-deep); text-underline-offset: 3px; background: none; border: 0; cursor: button; width: 100%; min-height: 40px; font-family: inherit; text-decoration: underline; }
+.vip-link-sm { display: block; margin-top: 0.15rem; text-align: center; font-size: 0.76rem; color: var(--ocean-deep); text-underline-offset: 3px; background: none; border: 0; cursor: pointer; width: 100%; min-height: 40px; font-family: inherit; text-decoration: underline; }
 .vip-section { padding: 3rem 0 0.5rem; }
 .vip-card { border-radius: var(--r-big); padding: 2.25rem 2rem; background: linear-gradient(135deg, var(--cream-warm), var(--teal-soft) 55%, var(--lagoon)); border: 1px solid var(--hair); box-shadow: 0 20px 60px rgba(74,155,173,0.1); text-align: center; }
 .vip-card h2 { margin: 0.35rem 0 0.6rem; font-family: 'Cormorant Garamond', serif; font-size: clamp(1.9rem, 4vw, 2.6rem); font-weight: 600; line-height: 1.12; }
@@ -1326,7 +1326,7 @@ html, body { overflow-x: hidden; }
 .vip-btns { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; }
 .vip-wa-btn { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 52px; padding: 0 1.9rem; border-radius: 50px; background: #25D366; color: #fff; text-decoration: none; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; box-shadow: 0 8px 26px rgba(37,211,102,0.3); transition: transform .3s ease; }
 .vip-wa-btn:hover { transform: translateY(-2px); }
-.vip-email-btn { min-height: 52px; padding: 0 1.7rem; border-radius: 50px; border: 1px solid rgba(201,169,110,0.5); background: rgba(255,255,255,0.9); color: var(--text-dark); font-family: 'Jost', sans-serif; font-size: 0.74rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; cursor: button; }
+.vip-email-btn { min-height: 52px; padding: 0 1.7rem; border-radius: 50px; border: 1px solid rgba(201,169,110,0.5); background: rgba(255,255,255,0.9); color: var(--text-dark); font-family: 'Jost', sans-serif; font-size: 0.74rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; }
 .vip-fine { margin-top: 0.9rem; font-size: 0.72rem; color: var(--text-light); }
 /* popup */
 .tge-pop { position: fixed; inset: 0; z-index: 10001; display: none; align-items: center; justify-content: center; padding: 1rem; background: rgba(28,43,45,0.55); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
@@ -1345,11 +1345,11 @@ html, body { overflow-x: hidden; }
 .tge-pop-field span { display: block; font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; margin-bottom: 0.3rem; color: var(--text-light); }
 .tge-pop-field input { width: 100%; box-sizing: border-box; min-height: 46px; padding: 0 1rem; border-radius: 14px; border: 1px solid var(--hair-2); background: #fff; font-family: 'Jost', sans-serif; font-size: 0.95rem; color: var(--text-dark); }
 .tge-pop-field input:focus { outline: 2px solid var(--ocean); outline-offset: 1px; }
-.tge-pop-submit { width: 100%; min-height: 50px; margin-top: 0.3rem; border: 0; border-radius: 50px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #fff; font-family: 'Jost', sans-serif; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; cursor: button; box-shadow: 0 8px 30px rgba(201,169,110,0.3); }
+.tge-pop-submit { width: 100%; min-height: 50px; margin-top: 0.3rem; border: 0; border-radius: 50px; background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #fff; font-family: 'Jost', sans-serif; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; cursor: pointer; box-shadow: 0 8px 30px rgba(201,169,110,0.3); }
 .tge-pop-submit[disabled] { opacity: 0.6; cursor: wait; }
 .tge-pop-fine { margin: 0.75rem 0 0; text-align: center; font-size: 0.7rem; color: var(--text-light); }
 .tge-pop-err { margin: 0.5rem 0 0; font-size: 0.8rem; color: var(--rose-text); text-align: center; }
-.tge-pop-close { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; border-radius: 50px; border: 0; background: rgba(255,255,255,0.25); color: #fff; font-size: 1.4rem; line-height: 1; cursor: button; }
+.tge-pop-close { position: absolute; top: 10px; right: 10px; width: 44px; height: 44px; border-radius: 50px; border: 0; background: rgba(255,255,255,0.25); color: #fff; font-size: 1.4rem; line-height: 1; cursor: pointer; }
 .tge-pop-done { text-align: center; padding: 0.4rem 0 0.2rem; }
 .tge-pop-done h3 { margin: 0 0 0.4rem; font-family: 'Cormorant Garamond', serif; font-size: 1.7rem; font-weight: 600; }
 .tge-pop-done p { margin: 0 0 1.1rem; font-size: 0.9rem; line-height: 1.6; }
@@ -1396,7 +1396,7 @@ html, body { overflow-x: hidden; }
 <style id="tge-fx-css">
 /* ===== Currency picker (added on top) ===== */
 .tge-fx { position: relative; display: inline-flex; align-items: center; flex: 0 0 auto; }
-.tge-fx select { -webkit-appearance: none; -moz-appearance: none; appearance: none; height: 34px; min-height: 34px; margin: 0; padding: 0 1.55rem 0 0.75rem; border-radius: 50px; border: 1px solid rgba(201,169,110,0.45); background: rgba(255,255,255,0.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%232D7A8C' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 0.6rem center; color: #2D7A8C; font-family: 'Jost', sans-serif; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; line-height: 1; cursor: button; }
+.tge-fx select { -webkit-appearance: none; -moz-appearance: none; appearance: none; height: 34px; min-height: 34px; margin: 0; padding: 0 1.55rem 0 0.75rem; border-radius: 50px; border: 1px solid rgba(201,169,110,0.45); background: rgba(255,255,255,0.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%232D7A8C' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 0.6rem center; color: #2D7A8C; font-family: 'Jost', sans-serif; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; line-height: 1; cursor: pointer; }
 .tge-fx select:hover { border-color: #C9A96E; }
 .tge-fx select:focus-visible { outline: 2px solid #2D7A8C; outline-offset: 2px; }
 .tge-fx-tip { position: absolute; top: calc(100% + 6px); right: 0; z-index: 5; width: max-content; max-width: min(240px, 80vw); white-space: normal; text-align: center; line-height: 1.35; padding: 0.3rem 0.6rem; border-radius: 10px; background: #2D7A8C; color: #fff; font-family: 'Jost', sans-serif; font-size: 0.62rem; letter-spacing: 0.04em; pointer-events: none; opacity: 0; transform: translateY(-3px); transition: opacity .25s ease, transform .25s ease; }
@@ -1460,7 +1460,7 @@ html, body { overflow-x: hidden; }
 </nav>
 
 <div class="trip-mosaic-wrap"><div class="mosaic-wrap-rel" style="position:relative">
-  <div class="trip-mosaic"><button type="button" class="mosaic-tile" data-goto="gallery" aria-label="Island Life - Explore 3 Islands"><img src="lembongan.jpg" alt="Nusa Lembongan island on the ISLAND LIFE Bali girls trip" decoding="async"><span class="mosaic-cap">Island Life - Explore 3 islands</span></button><button type="button" class="mosaic-tile" data-goto="gallery" aria-label="Swim with Manta Rays"><img src="manta2.jpg" alt="Swimming with manta rays in Nusa Penida, Bali" decoding="async"><span class="mosaic-cap">Swim with Manta Rays</span></button><button type="button" class="mosaic-tile" data-goto="gallery" aria-label="Stay in Luxe Private Pool Villas"><img src="lannaland_villa.webp" alt="Private pool villa from a previous TGE Bali girls trip" decoding="async"><span class="mosaic-cap">Stay in Luxe Private Pool Villas</span></button><button type="button" class="mosaic-tile" data-goto="gallery" aria-label="Lush Views & Jungle Vibes in Ubud"><img src="ubud.jpg" alt="Lush jungle views in Ubud, Bali" decoding="async"><span class="mosaic-cap">Lush Views & Jungle Vibes in Ubud</span></button><button type="button" class="mosaic-tile" data-goto="gallery" aria-label="Unreal Sunsets &amp; Core Memories Unlocked"><img src="aug26/islandlife_sunset.webp" alt="Sunset with the girls on the ISLAND LIFE Bali trip" decoding="async"><span class="mosaic-cap">Unreal Sunsets &amp; Core Memories Unlocked</span></button><button class="mosaic-all" data-goto="gallery"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Your Paradise Awaits</button></div>
+  <div class="trip-mosaic"><button type="button" class="mosaic-tile" data-goto="gallery" aria-label="Island Life - Explore 3 Islands"><img src="lembongan.jpg" alt="Nusa Lembongan island on the ISLAND LIFE Bali girls trip" decoding="async"><span class="mosaic-cap">Island Life - Explore 3 islands</span></button><button type="button" class="mosaic-tile" data-goto="gallery" aria-label="Swim with Manta Rays"><img src="manta2.jpg" alt="Swimming with manta rays in Nusa Penida, Bali" decoding="async"><span class="mosaic-cap">Swim with Manta Rays</span></button><button type="button" class="mosaic-tile" data-goto="gallery" aria-label="Stay in Luxe Private Pool Villas"><img src="lannaland_villa.webp" alt="Private pool villa from a previous TGE Bali girls trip" decoding="async"><span class="mosaic-cap">Stay in Luxe Private Pool Villas</span></button><button type="button" class="mosaic-tile" data-goto="gallery" aria-label="Lush Views & Jungle Vibes in Ubud"><img src="ubud.jpg" alt="Lush jungle views in Ubud, Bali" decoding="async"><span class="mosaic-cap">Lush Views & Jungle Vibes in Ubud</span></button><button type="button" class="mosaic-tile" data-goto="gallery" aria-label="Unreal Sunsets &amp; Core Memories Unlocked"><img src="aug26/islandlife_sunset.webp" alt="Sunset with the girls on the ISLAND LIFE Bali trip" decoding="async"><span class="mosaic-cap">Unreal Sunsets &amp; Core Memories Unlocked</span></button><button type="button" class="mosaic-all" data-goto="gallery"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Your Paradise Awaits</button></div>
   <span class="mosaic-count" aria-hidden="true"></span>
 </div></div>
 
@@ -2094,7 +2094,7 @@ html, body { overflow-x: hidden; }
 <div class="why-card featured reveal"><button aria-expanded="false" class="why-card-head" type="button"><div class="why-icon">🌊</div><div class="why-card-title">Bucket-List Experiences</div><span aria-hidden="true" class="why-caret">▾</span></button>
 
 
-<div class="why-card-text">Swimming with Manta Rays &amp; Turtles, living your best island life with the girls, ocean therapy &amp; jungle vibes, deep connections, bucket-list experiences & shared core memories that you'll remember forever.</div>
+<div class="why-card-text">Swimming with Manta Rays &amp; Turtles, living your best island life with the girls, ocean therapy &amp; jungle vibes, deep connections, bucket-list experiences &amp; shared core memories that you'll remember forever.</div>
 </div>
 <div class="why-card reveal"><button aria-expanded="false" class="why-card-head" type="button"><div class="why-icon">🪷</div><div class="why-card-title">Bespoke &amp; Curated Experiences, Small Groups</div><span aria-hidden="true" class="why-caret">▾</span></button>
 
@@ -2346,11 +2346,11 @@ html, body { overflow-x: hidden; }
 </div>
 <div class="faq-item reveal">
 <div class="faq-question">Where does this trip go to?<svg class="faq-arrow" fill="none" height="8" viewbox="0 0 14 8" width="14"><path d="M1 1l6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></svg></div>
-<div class="faq-answer"><div class="faq-answer-text">ISLAND LIFE explores 3 different islands: Bali, Nusa Penida &amp; Nusa Lembongan! Within Bali we'll also explore a few different areas including Ubud (jungles & lush rice terraces), Seminyak/Canggu (trendy/brunchy area) &amp; more! All the transfers to &amp; from the different islands and areas, girls road trip to &amp; from Ubud, speedboats, tickets &amp; retribution/entry fees to the other islands are all included. You get to make the most out of Bali &amp; the island life without doing any of the planning!</div></div>
+<div class="faq-answer"><div class="faq-answer-text">ISLAND LIFE explores 3 different islands: Bali, Nusa Penida &amp; Nusa Lembongan! Within Bali we'll also explore a few different areas including Ubud (jungles &amp; lush rice terraces), Seminyak/Canggu (trendy/brunchy area) &amp; more! All the transfers to &amp; from the different islands and areas, girls road trip to &amp; from Ubud, speedboats, tickets &amp; retribution/entry fees to the other islands are all included. You get to make the most out of Bali &amp; the island life without doing any of the planning!</div></div>
 </div>
 <div class="faq-item reveal">
 <div class="faq-question">Who is this trip for?<svg class="faq-arrow" fill="none" height="8" viewbox="0 0 14 8" width="14"><path d="M1 1l6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></svg></div>
-<div class="faq-answer"><div class="faq-answer-text">Women aged 20–40 who love travel, adventures, connect with like-minded girls, want to live life to its fullest & have a supportive girls community that builds you up - all while ticking off bucket-list experiences. Whether you're coming solo or with a friend, we'd love for you to join us and have the best time living your island life with the girls!</div></div>
+<div class="faq-answer"><div class="faq-answer-text">Women aged 20–40 who love travel, adventures, connect with like-minded girls, want to live life to its fullest &amp; have a supportive girls community that builds you up - all while ticking off bucket-list experiences. Whether you're coming solo or with a friend, we'd love for you to join us and have the best time living your island life with the girls!</div></div>
 </div>
 <div class="faq-item reveal">
 <div class="faq-question">What kind of accommodation will we be staying at?<svg class="faq-arrow" fill="none" height="8" viewbox="0 0 14 8" width="14"><path d="M1 1l6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></svg></div>
@@ -2362,7 +2362,7 @@ html, body { overflow-x: hidden; }
 </div>
 <div class="faq-item reveal">
 <div class="faq-question">What is it like seeing the Manta Rays? Is it safe to swim with them?<svg class="faq-arrow" fill="none" height="8" viewbox="0 0 14 8" width="14"><path d="M1 1l6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></svg></div>
-<div class="faq-answer"><div class="faq-answer-text">It's genuinely such a surreal, bucket-list experience! Manta Rays are such majestic yet gentle creatures and are completely safe to swim with! Unlike sting rays, Manta Rays have no stingers/barbs/stinging tails on them so they will not sting you and they also have no teeth for biting. They only eat planktons & tiny fish and don't harm humans at all. They are big in size but they are gentle, beautiful and peaceful creatures and seeing them AT LEAST once in your life is definitely a MUST DO on your bucketlist and such a beautiful, surreal experience!</div></div>
+<div class="faq-answer"><div class="faq-answer-text">It's genuinely such a surreal, bucket-list experience! Manta Rays are such majestic yet gentle creatures and are completely safe to swim with! Unlike sting rays, Manta Rays have no stingers/barbs/stinging tails on them so they will not sting you and they also have no teeth for biting. They only eat planktons &amp; tiny fish and don't harm humans at all. They are big in size but they are gentle, beautiful and peaceful creatures and seeing them AT LEAST once in your life is definitely a MUST DO on your bucketlist and such a beautiful, surreal experience!</div></div>
 </div>
 <div class="faq-item reveal">
 <div class="faq-question">What is the Travel Identity™ matching system?<svg class="faq-arrow" fill="none" height="8" viewbox="0 0 14 8" width="14"><path d="M1 1l6 6 6-6" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"></path></svg></div>
@@ -2443,7 +2443,7 @@ html, body { overflow-x: hidden; }
 <input name="_next" type="hidden" value="https://thatgirlexperiences.com/bali.html"/>
 <button class="interest-btn" type="submit">Register Interest ✦</button>
 </form>
-<p style="text-align:center;margin-top:1.1rem;font-size:0.74rem;color:var(--text-dark);">No spam, ever  ·  Exclusive deals &amp; first drops  ·  No commitments</p>
+<p style="text-align:center;margin-top:1.1rem;font-size:0.74rem;color:var(--text-dark);">No spam, ever  ·  Exclusive deals &amp; first drops  ·  No commitments</p>
 <div style="text-align: center; margin-top: 0.75rem;">
 <button class="wtrvl-download_brochure_button" data-env="https://www.wetravel.com" data-uid="2374713" data-uuid="6779947278" data-version="v0.3" href="https://www.wetravel.com/embed/download_brochure?uuid=6779947278" id="wetravel_download_brochure_widget_3">Download Itinerary</button>
 </div>
@@ -2504,7 +2504,7 @@ html, body { overflow-x: hidden; }
 </div>
 <input name="_subject" type="hidden" value="New enquiry from TGE ISLAND LIFE TRIP WEBSITE (Bali Island Life Trip)"/>
 <input name="_next" type="hidden" value="https://thatgirlexperiences.com"/>
-<button onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 30px rgba(201,169,110,0.3)'" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 12px 40px rgba(201,169,110,0.45)'" style="background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--white);border:none;padding:1.15rem 3rem;font-family:'Jost',sans-serif;font-size:0.88rem;font-weight:500;letter-spacing:0.25em;text-transform:uppercase;border-radius:60px;cursor:button;transition:all 0.4s ease;box-shadow:0 8px 30px rgba(201,169,110,0.3);" type="submit">
+<button onmouseout="this.style.transform='translateY(0)';this.style.boxShadow='0 8px 30px rgba(201,169,110,0.3)'" onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 12px 40px rgba(201,169,110,0.45)'" style="background:linear-gradient(135deg,var(--gold),var(--gold-light));color:var(--white);border:none;padding:1.15rem 3rem;font-family:'Jost',sans-serif;font-size:0.88rem;font-weight:500;letter-spacing:0.25em;text-transform:uppercase;border-radius:60px;cursor:pointer;transition:all 0.4s ease;box-shadow:0 8px 30px rgba(201,169,110,0.3);" type="submit">
       Send Message
     </button>
 </form>
@@ -2525,7 +2525,7 @@ html, body { overflow-x: hidden; }
       <a href="privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a>
     </div>
   </div>
-  <p class="footer-disclaimer">For all enquiries, please contact thatgirlexperiences@gmail.com  ·  All prices are in USD($)  ·  © 2026 That Girl Experiences</p>
+  <p class="footer-disclaimer">For all enquiries, please contact thatgirlexperiences@gmail.com  ·  All prices are in USD($)  ·  © 2026 That Girl Experiences</p>
 </footer>
 
 <div class="book-bar" id="bookBar">
